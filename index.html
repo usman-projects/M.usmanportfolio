@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Usman's Websites</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- PRELOADER -->
+    <div id="preloader"><div class="loader"></div></div>
+
+    <!-- MAGIC CURSOR -->
+    <div class="cursor"></div>
+
+    <!-- ANIMATED BACKGROUND -->
+    <canvas id="canvas"></canvas>
+
+    <!-- NAVBAR -->
+    <nav>
+        <div class="logo">USMAN'S <span>WEBSITES</span></div>
+        <div class="hamburger" onclick="toggleMenu()"><i class="fas fa-bars"></i></div>
+        <div class="nav-links">
+            <a href="index.html" class="active">Home</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero reveal">
+        <h3>Hello, I am</h3>
+        <h1>MUHAMMAD <span>USMAN</span></h1>
+        <div class="typing-container">I am a <span id="changing-text"></span></div>
+        <div>
+            <a href="about.html" class="btn-neon">View Profile</a>
+            <a href="contact.html" class="btn-neon" style="border-color:var(--secondary); color:var(--secondary); margin-left:20px;">Hire Me</a>
+        </div>
+    </section>
+
+    <!-- JAVASCRIPT CONNECT -->
+    <script src="script.js"></script>
+
+</body>
+</html>

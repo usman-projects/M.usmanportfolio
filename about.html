@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | Usman's Websites</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="cursor"></div>
+    <canvas id="canvas"></canvas>
+    
+    <nav>
+        <div class="logo">USMAN'S <span>WEBSITES</span></div>
+        <div class="hamburger" onclick="toggleMenu()"><i class="fas fa-bars"></i></div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html" class="active">About</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="card reveal">
+            <h1 style="color:white; border-bottom: 2px solid var(--primary); display:inline-block;">ABOUT <span>ME</span></h1>
+            <p style="margin-top:20px; color:#ccc; line-height:1.6;">
+                I am Usman, a creative developer who loves to code "Dhamakedar" websites. I use modern technologies like React, JavaScript, and CSS Animations to bring life to the web.
+            </p>
+        </div>
+
+        <div class="reveal">
+            <h2 style="color:white; margin: 40px 0 20px;">EDUCATION <span>JOURNEY</span></h2>
+            <div class="timeline-item">
+                <div class="year">2021 - 2025</div>
+                <h3>BS Computer Science</h3>
+                <p style="color:#aaa;">University of Engineering & Technology</p>
+            </div>
+            <div class="timeline-item">
+                <div class="year">2019 - 2021</div>
+                <h3>Intermediate (ICS)</h3>
+                <p style="color:#aaa;">Punjab Group of Colleges</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

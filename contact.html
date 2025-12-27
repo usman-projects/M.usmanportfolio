@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Usman's Websites</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="cursor"></div>
+    <canvas id="canvas"></canvas>
+    
+    <nav>
+        <div class="logo">USMAN'S <span>WEBSITES</span></div>
+        <div class="hamburger" onclick="toggleMenu()"><i class="fas fa-bars"></i></div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="contact.html" class="active">Contact</a>
+        </div>
+    </nav>
+
+    <div class="container reveal" style="max-width: 600px;">
+        <div class="card">
+            <h1 style="text-align:center; margin-bottom:20px;">CONTACT <span>ME</span></h1>
+            <form>
+                <label>Name</label>
+                <input type="text" placeholder="Your Name">
+                <label>Email</label>
+                <input type="email" placeholder="Your Email">
+                <label>Message</label>
+                <textarea rows="5" placeholder="Your Message"></textarea>
+                <button class="btn-neon" style="width:100%; margin-top:20px;">SEND</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
